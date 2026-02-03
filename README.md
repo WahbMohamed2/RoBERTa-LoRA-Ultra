@@ -456,7 +456,7 @@ This project is licensed under the MIT License.
 
 For questions or collaboration:
 - GitHub: [@wahbmohamed2](https://github.com/wahbmohamed2)
-- Email: your.email@example.com
+- Email: wahbmohamed407@gmail.com
 
 ---
 
