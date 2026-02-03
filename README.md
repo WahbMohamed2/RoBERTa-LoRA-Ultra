@@ -186,17 +186,17 @@ Where:
 ## Key Observations
 
 ### Strengths
-✅ Highly parameter-efficient (99.55% reduction)  
-✅ Strong overall accuracy (88.5%)  
-✅ Fast training convergence (< 20 minutes)  
-✅ Good generalization (minimal overfitting)  
-✅ Production-ready efficiency  
+ Highly parameter-efficient (99.55% reduction)  
+ Strong overall accuracy (88.5%)  
+ Fast training convergence (< 20 minutes)  
+ Good generalization (minimal overfitting)  
+ Production-ready efficiency  
 
 ### Challenges
-⚠️ Class imbalance affects minority class performance  
-⚠️ Semantic overlap between some categories  
-⚠️ Context dependency for short queries  
-⚠️ Lower performance on rare classes  
+ Class imbalance affects minority class performance  
+ Semantic overlap between some categories  
+ Context dependency for short queries  
+ Lower performance on rare classes  
 
 ## Future Improvements
 
