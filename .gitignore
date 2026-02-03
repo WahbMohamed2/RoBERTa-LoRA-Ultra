@@ -1,0 +1,31 @@
+# --- Machine Learning Artifacts ---
+# Folders created by your K-Fold loop (fold_0, fold_1, etc.)
+fold_*/
+# The final ensemble results folder
+best_ensemble/
+# Checkpoints and logs
+checkpoint-*/
+runs/
+
+# --- Data & Results ---
+# The dataset (usually too large for GitHub)
+cellula_toxic_data___1_.csv
+# Final metrics and evaluation files
+final_results.json
+*.log
+
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+lora_env/
+venv/
+build/
+dist/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,35 @@
+{
+  "config": {
+    "model_name": "distilbert-base-uncased",
+    "dataset_path": "C:\\CODING\\CELLULA\\WEEK1\\Cellula_1week_WahbMohamed\\BONUS\\cellula_toxic_data___1_.csv",
+    "max_length": 128,
+    "batch_size": 16,
+    "learning_rate": 0.0001,
+    "num_epochs": 5,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "test_size": 0.2,
+    "val_size": 0.1
+  },
+  "training_time": "24.0105",
+  "final_train_loss": 0.8840910918784864,
+  "test_metrics": {
+    "accuracy": 0.725,
+    "precision": 0.7375391092109358,
+    "recall": 0.725,
+    "f1": 0.7189900288417622
+  },
+  "label_mapping": {
+    "0": "Child Sexual Exploitation",
+    "1": "Elections",
+    "2": "Non-Violent Crimes",
+    "3": "Safe",
+    "4": "Sex-Related Crimes",
+    "5": "Suicide & Self-Harm",
+    "6": "Unknown S-Type",
+    "7": "Violent Crimes",
+    "8": "unsafe"
+  },
+  "timestamp": "2026-02-02 19:14:28"
+}
